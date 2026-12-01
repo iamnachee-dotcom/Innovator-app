@@ -28,7 +28,7 @@ jobs:
       - name: Prepare Android SDK (runner preinstalled)
         run: |
           echo "ANDROID_HOME=${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}" >> "$GITHUB_ENV"
-          sdkmanager --install 'platforms;android-35' 'build-tools;35.0.0'
+          "${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}/cmdline-tools/latest/bin/sdkmanager" --install 'platforms;android-35' 'build-tools;35.0.0'
       - name: Compile and test Android app
         run: gradle --no-daemon :android:testDebugUnitTest :android:assembleDebug
       - name: Verify built APK
