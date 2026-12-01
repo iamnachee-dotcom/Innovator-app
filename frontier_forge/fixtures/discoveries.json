@@ -1,0 +1,27 @@
+[
+  {
+    "uid": "will-be-recomputed", "title": "Hypothetical offline sensor analysis toolkit", "source": "fictional-demo",
+    "source_url": "https://example.org/demo/offline-sensors", "published_at": "", "summary": "Fictional release concept: an open-source library converts sensor streams into local anomaly summaries without cloud access.",
+    "sector": "Robotics", "metrics": {"synthetic": true}
+  },
+  {
+    "uid": "will-be-recomputed", "title": "Hypothetical neighborhood solar planning dataset", "source": "fictional-demo",
+    "source_url": "https://example.org/demo/solar-planning", "published_at": "", "summary": "Fictional data concept: a community energy dataset could help prototype local solar scheduling tools.",
+    "sector": "Energy", "metrics": {"synthetic": true}
+  },
+  {
+    "uid": "will-be-recomputed", "title": "Hypothetical low-bandwidth accessibility caption tool", "source": "fictional-demo",
+    "source_url": "https://example.org/demo/captions", "published_at": "", "summary": "Fictional open-source concept: accessibility captions are generated entirely offline for archived training videos.",
+    "sector": "Accessibility", "metrics": {"synthetic": true}
+  },
+  {
+    "uid": "will-be-recomputed", "title": "Hypothetical open scientific notebook validator", "source": "fictional-demo",
+    "source_url": "https://example.org/demo/lab-data", "published_at": "", "summary": "Fictional research tool concept: a local API checks scientific data notebooks for consistent experiment metadata.",
+    "sector": "Biotech", "metrics": {"synthetic": true}
+  },
+  {
+    "uid": "will-be-recomputed", "title": "Hypothetical browser workflow audit library", "source": "fictional-demo",
+    "source_url": "https://example.org/demo/web-audit", "published_at": "", "summary": "Fictional tool concept: an open source browser release records repeatable accessibility and usability checks.",
+    "sector": "Web", "metrics": {"synthetic": true}
+  }
+]

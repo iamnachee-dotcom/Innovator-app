@@ -1,0 +1,7 @@
+{
+  "id": "research_signal", "version": "1.0", "kind": "declarative_skill",
+  "description": "Collect primary release records and public discussion links. Never execute external code.",
+  "inputs": ["source", "title", "link", "published_at"],
+  "outputs": ["normalized_discovery", "provenance"],
+  "requires_approval": false, "external_side_effects": "read_only"
+}

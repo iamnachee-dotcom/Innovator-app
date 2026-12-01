@@ -1,0 +1,21 @@
+name: Manual container sandbox check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Inspect Docker availability
+        run: docker version
+      - name: Explicitly download approved test image
+        run: docker pull python:3.12-alpine
+      - name: Run preflight
+        run: python -m frontier_forge invent-readiness
+      - name: Test sandbox boundary without any Gemini calls
+        run: python -m unittest tests.test_autonomous_invention -v

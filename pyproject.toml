@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "frontier-forge"
+version = "0.12.0"
+description = "Local-first Gemini research, reviewed product studio and opt-in sandbox-guarded Python invention lab"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+[project.scripts]
+frontier-forge = "frontier_forge.cli:main"
+[tool.setuptools.packages.find]
+include = ["frontier_forge*"]
+
+[tool.setuptools.package-data]
+frontier_forge = ["fixtures/*.json", "skills_registry/*.json", "templates/*.html", "templates/*.py", "agent_skills/*/SKILL.md"]

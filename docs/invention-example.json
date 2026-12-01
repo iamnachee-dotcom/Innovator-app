@@ -1,0 +1,9 @@
+{
+  "name": "Local Experiment Tracker",
+  "goal": "Build a small offline command-line application to add experiment notes and list saved experiments using a local JSON data file.",
+  "acceptance": [
+    "Add an experiment with a title and observation",
+    "List all experiments without contacting the network",
+    "Reject an empty experiment title"
+  ]
+}

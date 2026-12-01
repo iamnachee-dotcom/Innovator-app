@@ -1,0 +1,7 @@
+{
+  "id": "opportunity_brief", "version": "1.0", "kind": "declarative_skill",
+  "description": "Convert a human-approved discovery into a validation brief and standalone research notebook.",
+  "inputs": ["approved_discovery", "evidence_flags"],
+  "outputs": ["BRIEF.md", "index.html", "architecture.json"],
+  "requires_approval": true, "external_side_effects": "local_files_only"
+}

@@ -1,0 +1,40 @@
+name: Public live feed smoke (optional)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check DNS and HTTP from GitHub runner
+        run: |
+          set +e
+          python -m frontier_forge doctor --http > "$RUNNER_TEMP/doctor.json"
+          code=$?
+          cat "$RUNNER_TEMP/doctor.json"
+          echo "Doctor exit: $code"
+          # The strict scan below is the authoritative job gate; retain diagnostics on failure.
+          exit 0
+      - name: Run public feed ingestion with strict error status
+        shell: bash
+        run: |
+          set -o pipefail
+          python -m frontier_forge --db "$RUNNER_TEMP/live.db" scan --repos 7 --hn 4 --arxiv 1 --strict | tee "$RUNNER_TEMP/live-report.txt"
+          python -m frontier_forge --db "$RUNNER_TEMP/live.db" list --limit 20 | tee "$RUNNER_TEMP/imported-records.txt"
+      - name: Save diagnostics (even if offline, partial, or failed)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontier-forge-live-feed-diagnostics
+          if-no-files-found: warn
+          retention-days: 7
+          path: |
+            ${{ runner.temp }}/doctor.json
+            ${{ runner.temp }}/live-report.txt
+            ${{ runner.temp }}/imported-records.txt
