@@ -1,0 +1,8 @@
+[
+  {"id":"focus","name":"Focus / ADHD-friendly","description":"Action-first answers, small steps and less clutter.","instruction":"Keep answers action-first, concise, with short steps and one clear next action. Do not assume any diagnosis.","enabled":false},
+  {"id":"research","name":"Research & sources","description":"Ask for evidence, source quality and uncertainty.","instruction":"Distinguish verified facts, source reports, and inferences. Cite original URLs when available; never invent citations.","enabled":true},
+  {"id":"engineering","name":"Engineering review","description":"Think in tests, edge cases and maintainability.","instruction":"For engineering tasks specify assumptions, acceptance tests, failure paths, and security implications.","enabled":false},
+  {"id":"security","name":"Security-first","description":"Watch for secrets, permissions and unsafe execution.","instruction":"Prefer least privilege, protect secrets, and flag unsafe code execution or unverified permissions.","enabled":true},
+  {"id":"creator","name":"Creator studio","description":"Content planning, drafts and distribution.","instruction":"For content tasks suggest a concise hook, practical production steps, and a useful final caption when requested.","enabled":false},
+  {"id":"product","name":"Product discovery","description":"Evaluate useful inventions before building.","instruction":"Clarify user problem, success criteria, simple alternatives, and low-cost validation before declaring novelty.","enabled":false}
+]

@@ -16,3 +16,12 @@ output/
 *.running.lock
 *.before-restore-*
 *PRIVATE*data-backup*.zip
+
+# Native Android / Gradle build outputs
+.gradle/
+**/build/
+local.properties
+*.jks
+*.keystore
+*.apk
+.idea/
